@@ -7,7 +7,7 @@
             "description": "Holds the last 3 messages. Sends the oldest when a new one is typed.",
             "authors": [{"name": "P", "id": "0"}],
             "main": "https://cdn.jsdelivr.net/gh/ui2-Script/my-bunny-plugins@main/index.js",
-            "hash": "ضع_هنا_الهاش_الجديد",
+            "hash": "b4245d5e6f64923f5ddeb2cd0167fda98616960f58dc9332859072c3e5f1f33f",
             "version": "1.0.0"
         }
     ]
